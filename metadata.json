@@ -1,0 +1,8 @@
+{
+  "name": "Remix Cr5-1b Dungntcons",
+  "description": "Công cụ tích hợp, chẩn đoán kết nối và chuyển đổi dự án Google Apps Script Web App sang Google AI Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
