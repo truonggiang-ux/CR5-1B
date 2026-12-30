@@ -1,7 +1,7 @@
 import {
-  PortalData,
-  StandardRecord,
-  SubmittalRecord,
+  type PortalData,
+  type StandardRecord,
+  type SubmittalRecord,
   computeDashboardStats,
   dateKey,
   extractDriveId,
